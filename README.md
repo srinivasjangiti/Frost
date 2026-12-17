@@ -5,7 +5,7 @@
 ### *Few-shot & Cold-start Recommendation with Objective-balanced Serendipity & Trade-offs*
 
 [![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717.svg?logo=github&logoColor=white)](https://github.com/srinivasjangiti/frost)
-[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io)
+[![Streamlit Setup](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](#-4-interactive-demo)
 [![Python 3.12](https://img.shields.io/badge/Python-3.12%2B-blue.svg?logo=python&logoColor=white)](https://www.python.org/)
 [![PyTorch](https://img.shields.io/badge/PyTorch-2.2%2B-EE4C2C.svg?logo=pytorch&logoColor=white)](https://pytorch.org/)
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-Transformers%20%7C%20SentenceTransformers-yellow.svg?logo=huggingface&logoColor=white)](https://huggingface.co/)
@@ -17,12 +17,12 @@
 
 ### 🌐 Showcase Links
 **GitHub Repository**: [github.com/srinivasjangiti/frost](https://github.com/srinivasjangiti/frost)  
-**Live Demo Deployment**: [Deploy on Streamlit Community Cloud](https://share.streamlit.io) *(Main file: `app.py`)*
+**Interactive demo**: [Run locally or deploy it yourself](#-4-interactive-demo) *(Main file: `app.py`)*
 
 [The Problem](#-1-the-problem--overview) •
 [Architecture](#-2-system-architecture) •
 [Empirical Results](#-3-verified-benchmark-results) •
-[Interactive Live Demo](#-4-interactive-live-demo) •
+[Interactive Demo](#-4-interactive-demo) •
 [Full Pipeline](#-5-running-the-research-pipeline) •
 [Citation](#-citation)
 
@@ -120,9 +120,9 @@ These figures are taken directly from the author's experimental evaluation logs 
 
 ---
 
-## 🖥️ 4. Interactive Live Demo
+## 🖥️ 4. Interactive Demo
 
-FROST includes an interactive **Streamlit web demonstration** (`app.py`) connected directly to the production ML pipeline.
+FROST includes an interactive **Streamlit web demonstration** (`app.py`) connected to the research ML pipeline.
 
 ### Run Locally:
 ```bash
