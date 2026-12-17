@@ -1,34 +1,19 @@
-<div align="center">
+# FROST | Few-shot and cold-start recommendation research
 
-# ❄️ FROST: Few-Shot & Cold-Start Recommendation Benchmark Pipeline
+A recommendation benchmarking pipeline exploring how hybrid retrieval and neural reranking perform when user-item interactions are sparse. Evaluation considers accuracy alongside discovery, diversity and exposure inequality.
 
-### *Few-shot & Cold-start Recommendation with Objective-balanced Serendipity & Trade-offs*
+[Interactive demo instructions](#-4-interactive-demo) · [Evaluation source](src/) · [Citation](CITATION.cff) · [Referenced research DOI](https://doi.org/10.5281/zenodo.18772321)
 
-[![GitHub Repo](https://img.shields.io/badge/GitHub-Repository-181717.svg?logo=github&logoColor=white)](https://github.com/srinivasjangiti/frost)
-[![Streamlit Setup](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](#-4-interactive-demo)
-[![Python 3.12](https://img.shields.io/badge/Python-3.12%2B-blue.svg?logo=python&logoColor=white)](https://www.python.org/)
-[![PyTorch](https://img.shields.io/badge/PyTorch-2.2%2B-EE4C2C.svg?logo=pytorch&logoColor=white)](https://pytorch.org/)
-[![HuggingFace](https://img.shields.io/badge/HuggingFace-Transformers%20%7C%20SentenceTransformers-yellow.svg?logo=huggingface&logoColor=white)](https://huggingface.co/)
-[![FAISS](https://img.shields.io/badge/FAISS-Dense%20Vector%20Search-green.svg)](https://github.com/facebookresearch/faiss)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.18772321.svg)](https://doi.org/10.5281/zenodo.18772321)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE.txt)
+## Project highlights
 
----
+- **Hybrid retrieval:** BM25 and dense semantic search with FAISS, followed by neural cross-encoder reranking.
+- **Evaluation:** Recall@K, HR@10, nDCG, novelty, intra-list diversity and exposure Gini.
+- **Recorded results:** 56.7% candidate recall at K=200 and 92.3% at K=1,000 in the documented experiment; comparative results and methodology are in the benchmark section.
+- **Reproducibility:** Data-processing, experiment and evaluation modules plus a Streamlit entry point.
 
-### 🌐 Showcase Links
-**GitHub Repository**: [github.com/srinivasjangiti/frost](https://github.com/srinivasjangiti/frost)  
-**Interactive demo**: [Run locally or deploy it yourself](#-4-interactive-demo) *(Main file: `app.py`)*
-
-[The Problem](#-1-the-problem--overview) •
-[Architecture](#-2-system-architecture) •
-[Empirical Results](#-3-verified-benchmark-results) •
-[Interactive Demo](#-4-interactive-demo) •
-[Full Pipeline](#-5-running-the-research-pipeline) •
-[Citation](#-citation)
+> **Scope:** Research implementation and recorded benchmark results, not independently rerun or representative of every dataset. Cite the original referenced work by Ekaterina Lemdiasova and Nikita Zmanovskii as documented in the repository.
 
 ---
-
-</div>
 
 ## 📌 1. The Problem & Overview
 
